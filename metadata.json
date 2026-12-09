@@ -1,0 +1,6 @@
+{
+  "name": "Trikuma",
+  "description": "Plan smarter. Celebrate better. An AI-powered event planning assistant for schedules, budgets, preparation checklists, and multi-agent review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
